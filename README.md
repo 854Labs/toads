@@ -1,4 +1,6 @@
 # Toads for AI assistants
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-854labs-toads-17f988df/badge.svg)](https://www.tensorblock.co/mcp/servers/github-854labs-toads-17f988df)
+
 
 <img src="assets/icon.png" alt="Toads" width="96" align="right">
 
